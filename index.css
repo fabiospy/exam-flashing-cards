@@ -1,0 +1,280 @@
+body {
+	padding: 24px 24px;
+	background-color: #f8f4f0;
+	display: flex;
+	flex-direction: column;
+	gap: 60px;
+}
+
+.carte-yellow {
+	background-color: #f4cb5f;
+	box-shadow: 4px 4px 0px 0px #382d21;
+	width: max-content;
+	padding: 8px;
+	border-radius: 9999px;
+}
+
+nav {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+
+button {
+	border: none;
+	padding: 12px;
+	text-align: center;
+	border-radius: 999px;
+	background-color: #fefffe;
+	display: flex;
+	gap: 20px;
+}
+
+.btn-yellow {
+	background-color: #f4cb5f;
+	border: 2px solid #382d21;
+}
+
+.btn-lie {
+	display: flex;
+	gap: 10px;
+	border: 2px solid #382d21;
+	box-shadow: 4px 4px 0px 0px #382d21;
+	background-color: #fefffe;
+	padding: 4px;
+	border-radius: 999px;
+}
+
+main {
+	display: flex;
+	flex-direction: column;
+	gap: 60px;
+}
+
+.btn {
+	border: 2px solid #382d21;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 20px;
+	width: 70%;
+}
+
+.chek {
+	display: flex;
+	gap: 10px;
+}
+
+.violet {
+	background-color: #fd8ae5;
+	border: 2px solid #382d21;
+	box-shadow: 4px 4px 0px 0px #382d21;
+	position: relative;
+	padding: 32px 24px 32px 34px;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	text-align: center;
+	flex-direction: column;
+	gap: 0px;
+}
+
+.etoile1 {
+	position: absolute;
+	right: 0;
+	top: 50px;
+}
+.etoile2 {
+	position: absolute;
+	bottom: 20px;
+	left: 10px;
+}
+
+h2 {
+	font-weight: 800;
+	font-style: ExtraBold;
+	font-size: 32px;
+	color: #382d21;
+	margin-bottom: 0;
+}
+
+.violet > p {
+	color: #382d21;
+	font-size: 20px;
+	font-weight: 500;
+	font-style: Medium;
+}
+
+.exp {
+	width: 115px;
+	height: 16px;
+	border-radius: 99px;
+	background-color: #fefffe;
+	border: 2px solid #382d21;
+}
+
+.barre {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	gap: 10px;
+	font-weight: 500;
+	color: #382d21;
+}
+
+.tout {
+	width: 100%;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+.button-violet {
+	display: flex;
+	flex-direction: column;
+	gap: 20px;
+}
+
+.violet-button {
+	display: flex;
+	flex-direction: column;
+	gap: 30px;
+}
+
+.swip {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+
+.flech {
+	border: 2px solid #382d21;
+	width: max-content;
+	height: max-content;
+	padding: 8px 12px;
+	border-radius: 999px;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+section {
+	border: 2px solid #382d21;
+	box-shadow: 4px 4px 0px 0px #382d21;
+	padding: 12px;
+	border-radius: 12px;
+	height: max-content;
+}
+
+.deux > article {
+	width: 84%;
+	border: 2px solid #382d21;
+	box-shadow: 4px 4px 0px 0px #382d21;
+	border-radius: 12px;
+	display: flex;
+	justify-content: space-between;
+}
+
+.deux {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	flex-direction: column;
+	gap: 30px;
+}
+
+#un {
+	background-color: #94aced;
+}
+
+.image {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	width: 40%;
+	border-top-right-radius: 12px;
+	border-bottom-right-radius: 12px;
+}
+
+#deux {
+	background-color: #46dbc9;
+}
+
+#trois {
+	background-color: #bbf45f;
+}
+
+#quatre {
+	background-color: #fd8ae5;
+}
+
+.text {
+  padding: 12px;
+}
+
+.none {
+  display: none;
+}
+
+.carte-des {
+  display: flex;
+justify-content: center;
+align-items: center;
+  gap: 10px;
+}
+
+.deux > * {
+	margin: 0;
+}
+
+@media screen and (width > 460px) {
+  .none {
+    display: block;
+  }
+  .carte-yellow {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 14px 14px;
+  }
+  main {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+  section {
+    width:  65%;
+  }
+  .deux {
+    width: 20%;
+  }
+  .formulaire {
+    display: flex;
+    justify-content: space-between;
+  }
+  .btn {
+    padding: 12px 24px;
+    width: max-content;
+    height: max-content;
+  }
+  .formchek {
+    display: flex;
+    gap: 10px;
+  }
+  .etoile2 {
+    bottom: 50px;
+    left: 50px;
+  }
+  .etoile1 {
+    top: 10px;
+  }
+  .violet {
+    padding: 56px 0;
+  }
+  .button-violet {
+    display: flex;
+    flex-direction: row;
+   justify-content: center;
+  align-items: center;}
+	.tout {
+		width: 20%;
+	}
+}
